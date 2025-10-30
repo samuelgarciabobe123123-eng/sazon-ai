@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ajustes - Sazón AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f48c25",
+            "background-light": "#f8f7f5",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-background-light">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-2xl text-[#181411] dark:text-background-light">arrow_back</span>
+</div>
+<h2 class="text-[#181411] dark:text-background-light text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Ajustes</h2>
+</div>
+<!-- Profile Header -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32" data-alt="User avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBp1m-vvBtZLtO2KV2cWtw3sPX4R-XEjM6YKz8TmpkBESEAzyJaUq1N-S3RQ36E5Ud-U-Tz8Ls_cRPXG9FFzah5ytcAVmClP8pWHSdSqGs8qLhoTIkDkDoyxCOu3A_7N1Ww2i-DUV12LUc3y93ipWLfS10Qs7eWOJMgsJljLGA8uTFetRSZ7KX_ac2ERwWZX3-KZu1vbw08Yq_SG-V-o3ZdU1dYoVwwOte8ClxHsjrBzhbQN6_yu0S6Tsc6kDc8bzlIGnrVllWfqw8");'></div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-[#181411] dark:text-background-light text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">Ana García</p>
+<p class="text-[#8a7560] dark:text-gray-400 text-base font-normal leading-normal text-center">ana.garcia@email.com</p>
+</div>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-[#f5f2f0] dark:bg-white/10 text-[#181411] dark:text-white text-sm font-bold leading-normal tracking-[0.015em] w-full max-w-[480px] @[480px]:w-auto">
+<span class="truncate">Editar Perfil</span>
+</button>
+</div>
+</div>
+<!-- Account Section -->
+<div class="px-4 pb-2 pt-4">
+<h3 class="text-[#181411] dark:text-background-light text-lg font-bold leading-tight tracking-[-0.015em]">CUENTA</h3>
+</div>
+<div class="flex flex-col gap-px bg-gray-200/50 dark:bg-white/10 mx-4 rounded-lg overflow-hidden">
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-[#181411] dark:text-background-light flex items-center justify-center rounded-lg bg-[#f5f2f0] dark:bg-white/10 shrink-0 size-10">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-base font-normal leading-normal flex-1 truncate">Perfil Familiar</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#181411] dark:text-background-light flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-[#181411] dark:text-background-light flex items-center justify-center rounded-lg bg-[#f5f2f0] dark:bg-white/10 shrink-0 size-10">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-base font-normal leading-normal flex-1 truncate">Mis Colmados</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#181411] dark:text-background-light flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Subscription Card -->
+<div class="p-4">
+<div class="flex flex-col gap-4 rounded-lg bg-primary/20 dark:bg-primary/30 p-4">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<h4 class="text-primary dark:text-white font-bold text-lg">Sazón Plus</h4>
+<p class="text-primary/80 dark:text-white/80 text-sm">Suscripción Activa</p>
+</div>
+<span class="material-symbols-outlined text-primary dark:text-white text-3xl">workspace_premium</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-sm">Tu plan se renueva el 24 de Julio, 2024.</p>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Gestionar Suscripción</span>
+</button>
+</div>
+</div>
+<!-- App Preferences Section -->
+<div class="px-4 pb-2 pt-4">
+<h3 class="text-[#181411] dark:text-background-light text-lg font-bold leading-tight tracking-[-0.015em]">PREFERENCIAS</h3>
+</div>
+<div class="flex flex-col gap-px bg-gray-200/50 dark:bg-white/10 mx-4 rounded-lg overflow-hidden">
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-[#181411] dark:text-background-light flex items-center justify-center rounded-lg bg-[#f5f2f0] dark:bg-white/10 shrink-0 size-10">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-base font-normal leading-normal flex-1 truncate">Notificaciones</p>
+</div>
+<div class="shrink-0">
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none dark:border-gray-600 dark:bg-gray-700"></div>
+</label>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-[#181411] dark:text-background-light flex items-center justify-center rounded-lg bg-[#f5f2f0] dark:bg-white/10 shrink-0 size-10">
+<span class="material-symbols-outlined">language</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-base font-normal leading-normal flex-1 truncate">Idioma</p>
+</div>
+<div class="shrink-0 flex items-center gap-2">
+<span class="text-sm text-gray-500 dark:text-gray-400">Español</span>
+<div class="text-[#181411] dark:text-background-light flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-[#181411] dark:text-background-light flex items-center justify-center rounded-lg bg-[#f5f2f0] dark:bg-white/10 shrink-0 size-10">
+<span class="material-symbols-outlined">dark_mode</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-base font-normal leading-normal flex-1 truncate">Tema</p>
+</div>
+<div class="shrink-0">
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="peer h-6 w-11 rounded-full bg-gray-200 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none dark:border-gray-600 dark:bg-gray-700"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Support and Legal Section -->
+<div class="px-4 pb-2 pt-4">
+<h3 class="text-[#181411] dark:text-background-light text-lg font-bold leading-tight tracking-[-0.015em]">SOPORTE Y LEGAL</h3>
+</div>
+<div class="flex flex-col gap-px bg-gray-200/50 dark:bg-white/10 mx-4 rounded-lg overflow-hidden">
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-[#181411] dark:text-background-light flex items-center justify-center rounded-lg bg-[#f5f2f0] dark:bg-white/10 shrink-0 size-10">
+<span class="material-symbols-outlined">help_outline</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-base font-normal leading-normal flex-1 truncate">Ayuda y Soporte</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#181411] dark:text-background-light flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-[#181411] dark:text-background-light flex items-center justify-center rounded-lg bg-[#f5f2f0] dark:bg-white/10 shrink-0 size-10">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-base font-normal leading-normal flex-1 truncate">Términos y Condiciones</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#181411] dark:text-background-light flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-14 justify-between">
+<div class="flex items-center gap-4">
+<div class="text-[#181411] dark:text-background-light flex items-center justify-center rounded-lg bg-[#f5f2f0] dark:bg-white/10 shrink-0 size-10">
+<span class="material-symbols-outlined">privacy_tip</span>
+</div>
+<p class="text-[#181411] dark:text-background-light text-base font-normal leading-normal flex-1 truncate">Política de Privacidad</p>
+</div>
+<div class="shrink-0">
+<div class="text-[#181411] dark:text-background-light flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Logout Button -->
+<div class="p-4 mt-4 mb-8">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-red-500/10 dark:bg-red-500/20 text-red-600 dark:text-red-400 text-base font-bold leading-normal">
+<span class="truncate">Cerrar Sesión</span>
+</button>
+</div>
+</div>
+</body></html>

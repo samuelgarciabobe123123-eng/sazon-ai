@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sazón AI - Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f48c25",
+            "background-light": "#f8f7f5",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .animate-fadeInScale {
+      animation: fadeInScale 1.2s ease-out forwards;
+    }
+    .animate-fadeIn {
+      animation: fadeIn 1s ease-out 0.8s forwards;
+      opacity: 0;
+    }
+    .animate-progress {
+      animation: progress 3s linear forwards;
+    }
+    @keyframes progress {
+      from { width: 0%; }
+      to { width: 100%; }
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-screen w-full flex-col items-center justify-center bg-background-light dark:bg-background-dark group/design-root overflow-hidden p-4">
+<!-- Main Content Area -->
+<div class="flex flex-col items-center justify-center flex-grow text-center">
+<!-- Logo Container with Animation -->
+<div class="flex flex-col items-center justify-center animate-fadeInScale">
+<div class="flex h-24 w-24 items-center justify-center rounded-xl bg-[#A6C4A9] dark:bg-opacity-80 mb-6 shadow-lg">
+<span class="material-symbols-outlined text-5xl text-white" data-icon="restaurant_menu">restaurant_menu</span>
+</div>
+<h1 class="text-[#181411] dark:text-background-light tracking-light text-[32px] font-bold leading-tight">Sazón AI</h1>
+</div>
+<!-- Tagline with Animation -->
+<p class="text-[#333333] dark:text-gray-300 text-base font-normal leading-normal pt-2 animate-fadeIn">El sabor de tu hogar, planificado por IA.</p>
+</div>
+<!-- Progress Bar Section -->
+<div class="w-full max-w-xs pb-10">
+<div class="flex flex-col gap-3">
+<div class="rounded-full bg-primary/20 dark:bg-primary/30">
+<div class="h-2 rounded-full bg-primary animate-progress"></div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

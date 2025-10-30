@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mis Recetas Favoritas - Sazón AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings:
+            'FILL' 1
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#00A79D",
+              "secondary": "#FFB600",
+              "background-light": "#F8F9FA",
+              "background-dark": "#1a1a1a",
+              "text-light": "#333333",
+              "text-dark": "#e5e5e5",
+              "text-muted-light": "#666666",
+              "text-muted-dark": "#999999",
+              "card-light": "#FFFFFF",
+              "card-dark": "#242424"
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "1.5rem", "xl": "2rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 pb-2 justify-between backdrop-blur-sm">
+<div class="text-text-light dark:text-text-dark flex size-12 shrink-0 items-center justify-start -ml-2">
+<span class="material-symbols-outlined text-3xl">arrow_back</span>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Mis Recetas Favoritas</h2>
+<div class="flex size-12 shrink-0 items-center justify-end"></div> <!-- Spacer to balance the title -->
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-text-muted-light dark:text-text-muted-dark flex border-none bg-card-light dark:bg-card-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-card-light dark:bg-card-dark focus:border-none h-full placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Buscar por nombre o ingrediente" value=""/>
+</div>
+</label>
+</div>
+<!-- Chips / Filters -->
+<div class="flex gap-3 px-4 py-1 pb-4 overflow-x-auto">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary pl-4 pr-4">
+<span class="material-symbols-outlined text-white text-base">tune</span>
+<p class="text-white text-sm font-medium leading-normal">Filtros</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Más recientes</p>
+<span class="material-symbols-outlined text-text-light dark:text-text-dark text-base">expand_more</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Más económicos</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark pl-4 pr-4">
+<p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Más rápidos</p>
+</button>
+</div>
+<!-- Image Grid -->
+<main class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4 p-4 flex-1">
+<div class="relative bg-cover bg-center flex flex-col rounded-lg justify-end aspect-[3/4] group" data-alt="A delicious bowl of Sancocho de 7 Carnes, a traditional Dominican stew.">
+<img alt="Sancocho de 7 Carnes" class="absolute inset-0 w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-W6pj7ssCtl2BJ-WrssX5g5mAnWvF60x-RjVMgST9vi0gO7z-MgkrK0dMpAdd_Opxpo_HwHMdFgrH-sOah6sMyYKP4n1MuHOos7SKqinyOcrZv4Ah0EhJ7QnuRyndo_tKipQTBsVaL8wzuPMFPEAH5CMy8f0nnvPRPaM_11xpuuadlnns0iTY_w1Fb1_spcUCFkLU7X-1uVy1Sz9XN6GLxeH8_gV6B3tc8_LWj1j-deXp2wARw4JxHEjeqU-2ggi17kBY0D-YhRs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+<div class="relative z-10 p-3 flex flex-col text-white">
+<div class="absolute top-2 right-2 flex size-8 items-center justify-center rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined fill text-secondary">favorite</span>
+</div>
+<h3 class="text-base font-bold leading-tight line-clamp-2 mb-2">Sancocho de 7 Carnes</h3>
+<div class="flex items-center gap-3 text-xs font-medium text-white/90">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>90 min</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span>$$$</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative bg-cover bg-center flex flex-col rounded-lg justify-end aspect-[3/4] group" data-alt="A plate of Mofongo Tradicional, made from mashed plantains.">
+<img alt="Mofongo Tradicional" class="absolute inset-0 w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm1bBQZ9IIZoLKRDfHyjoipiv5JT6kPt-E67FPmMBCmLG4czK0TgfRoxmqQFMJhA9GGnPCH6IOG2LjFP0qvLDw72ioTTTvvh5mafJbVYJE2fKJbnR-IAYpwSUBsR8RpS3NyQoiUUjwDw7AaPU45k4H0qiOcwqZf-S9FinCBhzddBAVFFn124u9QKTOd1r7NG_i4n1MUVb9oI23mYwnFEqJkjVs8Tk6bQ-mkgVnNjuMReu-TyB79WKLQUti8bDSM5_T9BBNPJQ9eDQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+<div class="relative z-10 p-3 flex flex-col text-white">
+<div class="absolute top-2 right-2 flex size-8 items-center justify-center rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined fill text-secondary">favorite</span>
+</div>
+<h3 class="text-base font-bold leading-tight line-clamp-2 mb-2">Mofongo Tradicional</h3>
+<div class="flex items-center gap-3 text-xs font-medium text-white/90">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>45 min</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span>$$</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative bg-cover bg-center flex flex-col rounded-lg justify-end aspect-[3/4] group" data-alt="A serving of Chivo Guisado a la Norteña, a flavorful goat stew.">
+<img alt="Chivo Guisado a la Norteña" class="absolute inset-0 w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMH2shYi8pA9u_19wLtjHzPDILrEIXIOqdt9mb415XAKmbJdHst4TdChO6Xmxi4LVBiYP-_Fg82GE7gj0BR7T6ilaWGcD0AZTHhmVjsXeoF1ALabN-4CpmtH2OcC4-KDbB6O0sQYdbe-_tnPeDY4ufzIAybSSHVgL1RD8gy9iyH23bh3l5p2Wcssvrb0b8YZo5BeStEKLXQGIwftav2inODnk9ZYIC2T1GQI3_XlJethbHq-xjD9xqUI9n0wQPlYFc8d5hTL_jmjg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+<div class="relative z-10 p-3 flex flex-col text-white">
+<div class="absolute top-2 right-2 flex size-8 items-center justify-center rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined fill text-secondary">favorite</span>
+</div>
+<h3 class="text-base font-bold leading-tight line-clamp-2 mb-2">Chivo Guisado a la Norteña</h3>
+<div class="flex items-center gap-3 text-xs font-medium text-white/90">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>120 min</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span>$$$</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative bg-cover bg-center flex flex-col rounded-lg justify-end aspect-[3/4] group" data-alt="Habichuelas con Dulce, a sweet cream of beans dessert.">
+<img alt="Habichuelas con Dulce" class="absolute inset-0 w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvfubI9oaD7a6syc-wJRkhlpwc0Et9vM7i3bAlUZpqdmoOzUxwnz-XVJMEgmuAsEjnxW-dLylDey5dyso68_N3tSebnxVQNbQkcEh71HpJ3TEZcOmFD-uCKeuMiVpjRy6-DCyP7wVvQCJ7NL147dZlKdaaWh0yx38UlQj_sz7T6KyzigGr-jodM-cxhWIQuVg_c86M8pfno2tFOiMbagJZ7586yNkUxll-ndPvJfmIYcJXKYLxbsC_cTR7gh8Q4oYOtsbMK7_5Ui4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+<div class="relative z-10 p-3 flex flex-col text-white">
+<div class="absolute top-2 right-2 flex size-8 items-center justify-center rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined fill text-secondary">favorite</span>
+</div>
+<h3 class="text-base font-bold leading-tight line-clamp-2 mb-2">Habichuelas con Dulce</h3>
+<div class="flex items-center gap-3 text-xs font-medium text-white/90">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>60 min</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span>$</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative bg-cover bg-center flex flex-col rounded-lg justify-end aspect-[3/4] group" data-alt="Pescado con Coco, fish cooked in a creamy coconut sauce.">
+<img alt="Pescado con Coco" class="absolute inset-0 w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwVn4AUOsv4mxQl8PIOh1iYn3pQDdSpkJNeHYTEeu5QVolPJu5YjoKEb76Ps-Ci44urXh4qtiDGQA2f4K8An83XVPrTYJG87vpFafp10gP3aIat-V56QKjY4dVtKy4Hu6NnpP_K5kQxJZqIvwmoHVKAj1RGZ2SKj8UMc8gQkCEx0wZCBde8zVBRRPWte38iAJeGxn0Jlgw_bfkJc4zl_ZW9hNL-9vCiBEFY1ybU4HnrSc_RIXrg2J6hNTrr3Wa5jXs1xDcLJGNPpQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+<div class="relative z-10 p-3 flex flex-col text-white">
+<div class="absolute top-2 right-2 flex size-8 items-center justify-center rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined fill text-secondary">favorite</span>
+</div>
+<h3 class="text-base font-bold leading-tight line-clamp-2 mb-2">Pescado con Coco</h3>
+<div class="flex items-center gap-3 text-xs font-medium text-white/90">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>35 min</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span>$$</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative bg-cover bg-center flex flex-col rounded-lg justify-end aspect-[3/4] group" data-alt="Pollo Guisado, a classic Dominican stewed chicken.">
+<img alt="Pollo Guisado" class="absolute inset-0 w-full h-full object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY6USiFqIlG2fiwxwmFrOHt03lzFNukbe8oGlyMK9gFRs-Ng2UE8L-N2DRi5P6h4AhiDD3E8NnKJDXUAlANYvOnOk-SruCCq2kO-U2QO2rWH6PSTpt0M8oNV6xQkRYALe1iNnPRz8Y-0lYUyewg2-kdQzP805xCVOUI0KkzXj1m5UneG6sXF8mdg4-IM0aEBPXlyxLZrNRugNjyocL4y7--oQmh98hGNUhnCvsDWMLbPcIf1f5AKwxZCAWYtpjghjwVu0vIMubME8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent rounded-lg"></div>
+<div class="relative z-10 p-3 flex flex-col text-white">
+<div class="absolute top-2 right-2 flex size-8 items-center justify-center rounded-full bg-black/30 backdrop-blur-sm">
+<span class="material-symbols-outlined fill text-secondary">favorite</span>
+</div>
+<h3 class="text-base font-bold leading-tight line-clamp-2 mb-2">Pollo Guisado</h3>
+<div class="flex items-center gap-3 text-xs font-medium text-white/90">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>50 min</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">payments</span>
+<span>$</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Nav Bar -->
+<div class="sticky bottom-0 z-10 flex gap-2 border-t border-black/5 dark:border-white/10 bg-background-light/80 dark:bg-background-dark/80 px-4 pb-3 pt-2 backdrop-blur-sm">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-muted-light dark:text-text-muted-dark" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Inicio</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-muted-light dark:text-text-muted-dark" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">search</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Explorar</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary dark:text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined fill">favorite</span>
+</div>
+<p class="text-xs font-bold leading-normal tracking-[0.015em]">Favoritos</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-muted-light dark:text-text-muted-dark" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Perfil</p>
+</a>
+</div>
+</div>
+</body></html>

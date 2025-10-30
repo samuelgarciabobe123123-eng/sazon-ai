@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sazón AI - Inicio</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f48c25",
+              "background-light": "#f8f7f5",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181411] dark:text-gray-200">
+<div class="relative mx-auto flex h-auto min-h-screen w-full max-w-md flex-col overflow-x-hidden bg-background-light dark:bg-background-dark pb-24">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="flex size-12 shrink-0 items-center justify-start text-primary">
+<span class="material-symbols-outlined !text-3xl">skillet</span>
+</div>
+<h2 class="text-[#181411] dark:text-gray-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Sazón AI</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-[#181411] dark:text-gray-200 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<main class="flex-grow">
+<h1 class="text-[#181411] dark:text-gray-100 tracking-light text-[32px] font-bold leading-tight px-4 text-left pb-1 pt-6">¡Hola, Ana!</h1>
+<p class="text-gray-600 dark:text-gray-400 text-base font-normal leading-normal pb-3 pt-1 px-4">¿Qué cocinamos hoy?</p>
+<!-- Primary CTA Button -->
+<div class="flex px-4 py-3">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-5 flex-1 bg-primary text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="truncate">Planificar mi semana</span>
+</button>
+</div>
+<!-- Resolution Mode Card -->
+<div class="p-4">
+<div class="flex items-stretch justify-between gap-4 rounded-lg bg-white dark:bg-background-dark dark:border dark:border-gray-700 p-4 shadow-sm">
+<div class="flex flex-[2_2_0px] flex-col gap-4">
+<div class="flex flex-col gap-1">
+<p class="text-[#181411] dark:text-gray-100 text-base font-bold leading-tight">Modo Resolución</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">¿No sabes qué cocinar con lo que tienes? ¡Tómale una foto!</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-8 px-4 flex-row bg-primary/20 dark:bg-primary/30 text-primary dark:text-orange-300 gap-1 text-sm font-medium leading-normal w-fit">
+<span class="truncate">Probar ahora</span>
+<span class="material-symbols-outlined !text-lg">arrow_forward</span>
+</button>
+</div>
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg flex-1" data-alt="Una ilustración abstracta de una cámara escaneando vegetales" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_ia_2DPdqdYYzlXqlip2mMILuakWjK9-doIbeg_Z297cX-x2B-9zNa35PbZdmASrqY1Dxbp3OKBT9SDAxVDIfIY8Eq6rsbyzqfKrL764b1XbkEHFOtc27cTnrjkfZfOccjK5138MxtBdzXQKQ6JUpJW3SZKmEQzdBJkJjwCGadoyzbEZoCCd9A4EDK8O5qfYzyyLXzlz0ScYYUkKtGjP11Nf88IWZKhsaxMrZGoxzRZ5FwEaRIEdSUU2GO3KnAdkHmgwXcFaAK_0");'></div>
+</div>
+</div>
+<!-- Suggestions Section -->
+<div class="px-4 pt-4 pb-2">
+<h3 class="text-xl font-bold text-[#181411] dark:text-gray-100">Sugerencias para ti</h3>
+</div>
+<!-- Recipe Cards Grid -->
+<div class="grid grid-cols-2 gap-4 px-4">
+<!-- Recipe Card 1 -->
+<div class="flex flex-col gap-2">
+<div class="relative w-full aspect-[4/3] rounded-lg bg-cover bg-center overflow-hidden" data-alt="Un plato de sancocho dominicano servido en un tazón de barro" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCelGTWeeGkQUcCppaOZbP_OtUV5RIPSwuEiG0YztxeYD1XASQnEvBeJI7--psgk-bTeSnwqmaN-A8fjyCu7Pb-HThcv7KSN180ssTlA2eelYkWEpi2vcX76XzmhH0n2BtCHYiRqf4eELq1jSAR-T7LGtysQQ8nCJxgK4q82W9EJO-germIN10uS5l7gCNi3dRIgKrb7tPkxxry_3GNsCWZzcHFJJFq0l3U8BXsSD2DPan3aBCtJ1zdCDTRDQsFSFWeiUCPCdk_8gY');">
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-black/40 text-white">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+</div>
+<p class="font-bold text-[#181411] dark:text-gray-200">Sancocho Dominicano</p>
+</div>
+<!-- Recipe Card 2 -->
+<div class="flex flex-col gap-2">
+<div class="relative w-full aspect-[4/3] rounded-lg bg-cover bg-center overflow-hidden" data-alt="Una vista de cerca de un plato de Mangú con cebollas rojas encurtidas" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDfPHhOTr7r1aif9439bm8GVdnmaG75vU3-AAneP51ACNyuIqI4qmscRpPa0XWbVTPJHZlJ0m5Zh6PyBOIEzcVRg14S7wltbOOeUEWpAPxAPR2YzoMGPXQ9fVd3NZAIGxWC8jwrX8nMLImXnsoNnQ9JnE-Zu7PY0XfU77PhNmuwt04nftPGiwambGcEAvPb39YE650JwAx194mrkyywDUR0MnKuvp0q1SxBnxIDZZT0PMpFiRBjGto3hBMg-IiAFH2op6zHwEULa3g');">
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<p class="font-bold text-[#181411] dark:text-gray-200">Mangú con Los Tres Golpes</p>
+</div>
+<!-- Recipe Card 3 -->
+<div class="flex flex-col gap-2">
+<div class="relative w-full aspect-[4/3] rounded-lg bg-cover bg-center overflow-hidden" data-alt="Plato de pollo guisado con arroz y habichuelas" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB6afu1kh_lEnpgh50f9wmfdvyZggMjvWXJHLUsSupu8qhYrLfQ-E0Hr6tj-BBUZkr8CcrINlVX1isuxVBHynn4TR0InEfp10IO9HLCOG-mNZhNIWkngRTiJGOcG5Kz5x2_T2rFNJBjurgUbFOCA9jlswTy-lFnNUrv1LE9fPY2aOx9Mp4bxZt1GCGZ3mZRxmIMQAVasraxCJRZizFSPWiB3ihm9X94PGZ3Pl4JyIn8X-mw8XId2ihdYEqih-XnqFK92i3XQfPGZJM');">
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-black/40 text-white">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+</div>
+<p class="font-bold text-[#181411] dark:text-gray-200">Pollo Guisado</p>
+</div>
+<!-- Recipe Card 4 -->
+<div class="flex flex-col gap-2">
+<div class="relative w-full aspect-[4/3] rounded-lg bg-cover bg-center overflow-hidden" data-alt="Yaroa de plátano maduro con carne y queso derretido" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB8k77Wg5QDBET6cgdCNGHdPLB9evuamiFO6uN0pcWR6-DZdNdlIQtYzI9vnz8bRzdKpGDiqe8mjOTkyfuDTCF9sI_OCmqMydI1wdjz1RTLniJd2fm0UCCKUE4LRiJM-FifwoxLfyQNQLte8fBC_nHB2V5z-V2PhiioROv82BAywSMT6HXbswkej8DjT9hKIvxufBSKGoAZeO6D5dWjcBF8e0B6Z3Ufm-cMufH_tPKNSJ0Oypp2RtcRj6mmRdtvXhvMreDNh4Fx_ow');">
+<button class="absolute top-2 right-2 flex h-8 w-8 items-center justify-center rounded-full bg-black/40 text-white">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+</div>
+<p class="font-bold text-[#181411] dark:text-gray-200">Yaroa de Plátano Maduro</p>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-10 mx-auto max-w-md border-t border-gray-200 dark:border-gray-700 bg-white/80 dark:bg-background-dark/80 backdrop-blur-lg">
+<div class="flex justify-around p-2">
+<a class="flex flex-col items-center justify-center text-primary w-1/4" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-bold">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 w-1/4" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-xs">Plan</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 w-1/4" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-xs">Recetas</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 w-1/4" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-xs">Compras</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

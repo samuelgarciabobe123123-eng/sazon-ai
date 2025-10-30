@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sazón AI - Capturar Ingredientes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2E7D32",
+              "accent": "#FF8A65",
+              "background-light": "#F5F5F5",
+              "background-dark": "#212121",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: inherit;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black">
+<div class="relative flex h-screen max-w-lg mx-auto w-full flex-col font-display group/design-root overflow-hidden">
+<!-- Camera View (Background) -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A variety of fresh vegetables and fruits spread out on a wooden surface, simulating a live camera feed." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7Md01M8KCeeJQ22RBtkY2y-SC2CVFGQQr-Qz9lasT1YSl3pHJg8jhFWL1b8k_YigMjadYl_SaayWz2iGjtAiR6-25zlrEZIKI863zYhs9MszmYquc2L86pxrmlP80jB4PcWj5MK_LTrS97VHA_iNTDsgt5ck0kipfGoaRdDET4P8REzkAJo1FlPRmoG20Zok7frFvyLGw3VmQaO4Row353u-yDXomHmUyhZj5MAj3-ObQqHp8XzChSWsJ11MPVupeuDOEEs07Ino');"></div>
+<div class="absolute inset-0 bg-black/20"></div> <!-- Subtle overlay for better UI contrast -->
+<!-- Top App Bar -->
+<header class="absolute top-0 left-0 right-0 z-10">
+<div class="flex items-center justify-between p-4">
+<button class="flex items-center justify-center size-10 rounded-full bg-black/40 text-background-light backdrop-blur-sm">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+<button class="flex items-center justify-center size-10 rounded-full bg-black/40 text-background-light backdrop-blur-sm">
+<span class="material-symbols-outlined text-2xl">bolt</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="relative flex flex-1 flex-col items-center justify-between pt-20 pb-4">
+<!-- Guide Text -->
+<div class="px-4 text-center">
+<p class="rounded-full bg-black/40 px-4 py-2 text-background-light text-base font-normal leading-normal backdrop-blur-sm">Coloca tus ingredientes dentro del recuadro</p>
+</div>
+<!-- Framing Guide -->
+<div class="absolute inset-0 flex items-center justify-center p-8 pointer-events-none">
+<div class="aspect-square w-full max-w-sm rounded-xl border-4 border-dashed border-primary"></div>
+</div>
+<!-- Camera Controls -->
+<footer class="w-full px-4">
+<div class="flex w-full items-center justify-center gap-6 rounded-full bg-black/80 p-3 text-background-light backdrop-blur-sm">
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white/20 text-inherit transition-colors hover:bg-white/30">
+<span class="material-symbols-outlined text-2xl">photo_library</span>
+</button>
+<button class="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-primary text-inherit ring-4 ring-primary/50 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-5xl !font-light" style="font-variation-settings: 'FILL' 1, 'wght' 300;">camera</span>
+</button>
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white/20 text-inherit transition-colors hover:bg-white/30">
+<span class="material-symbols-outlined text-2xl">flip_camera_android</span>
+</button>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

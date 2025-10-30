@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sazón AI - Planificador</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#f48c25",
+            "background-light": "#f8f7f5",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col group/design-root overflow-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light dark:bg-background-dark/80 backdrop-blur-sm p-4 pb-2 justify-between border-b border-gray-200 dark:border-white/10">
+<div class="text-[#181411] dark:text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h1 class="text-[#181411] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Planificador AI</h1>
+<div class="w-12"></div>
+</header>
+<!-- Chat History View -->
+<main class="flex-1 overflow-y-auto pb-4">
+<div class="flex flex-col gap-4">
+<!-- AI Message 1 -->
+<div class="flex items-end gap-3 p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" data-alt="Sazón AI assistant avatar with a tropical fruit pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCTrUv-ai_GO_YecziR1cuLKZrcPmo4Ix71XTzn3BA9y7opvHPcUEm-AEfcMrTk8p6JsVmVKPtDuso7ApdXYhOUlu-KTjAaIsDgWBXARMCtYXJ_2hMypaZnQku7_3AqGqswk1xo1kUnsuld1c5tX_cA7LQcaOB3CmUtjlKiLs20oW4rL21ig6FDzrP9cU3A5BbQ2tyrTcAaMKHmdl77O4oHWxjTj6-GAcq9uCuzIkyqC5Zo5t6vQEhF7lkiBZBvN15Uok6Pl6kMqmc");'></div>
+<div class="flex flex-1 flex-col gap-1 items-start">
+<p class="text-[#8a7560] dark:text-white/60 text-[13px] font-normal leading-normal max-w-[360px]">Sazón AI</p>
+<p class="text-base font-normal leading-normal flex max-w-[360px] rounded-xl px-4 py-3 bg-[#f5f2f0] dark:bg-background-dark text-[#181411] dark:text-white">
+              ¡Hola! Soy tu asistente Sazón AI. Vamos a crear un delicioso y económico plan de comidas dominicanas. Para empezar, ¿cuál es tu presupuesto semanal?
+            </p>
+</div>
+</div>
+<!-- User Message 1 -->
+<div class="flex items-end gap-3 p-4 justify-end">
+<div class="flex flex-1 flex-col gap-1 items-end">
+<p class="text-[#8a7560] dark:text-white/60 text-[13px] font-normal leading-normal max-w-[360px] text-right">Tú</p>
+<p class="text-base font-normal leading-normal flex max-w-[360px] rounded-xl px-4 py-3 bg-primary text-white">$2,500 DOP</p>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" data-alt="User avatar with a simple letter 'U'" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBHs5_gyi0BgnYQitrBPJys29QUssZeSiGd9qEMAeX3253T5QNqcENmjMcCPG2htDpPIWDMYbwVzVu_jLzksF2DuDE6GuP0ZZePoUky4rR50p7JCjExQZqgxuZ9jeafL2SXA8e7Y_UrB95O-gqNhHEOc-lvNn15QyL9beHJgxi6DIIECcvipDtHWKYN8ftnaAOIEPyJqIDVm8QxgkRnJswZRIgIREh7ZvHees2zVKn3TQUVLpDkT15SlQ-ZpAYwlFk7bWnsm6rlf1w");'></div>
+</div>
+<!-- AI Message 2 -->
+<div class="flex items-end gap-3 p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" data-alt="Sazón AI assistant avatar with a tropical fruit pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjVjPuc4gKDWg5Vzq5-4G4TXblSDcJVE9O3Er_TAiOBxKzLRxPsHc71tmCFBWdi3as4OZOywoz5UOJ7_-pmBBtbKgvr3oH6L7EtkKuFBoAzwdnU5X_sFnYuNo9k9mQEmX0so1H925VshzIO2b4tiDjo531p96-_FmQGTes7eGLib37CNsgJ9tLXCpSYU9kliOwFPOLF1xth4DlfI3OAD942Stt7zgd1ogMZ8qABmt8dBlXSmntjl57Ua2vjCG_uUUpwchri3XuFZA");'></div>
+<div class="flex flex-1 flex-col gap-2 items-start">
+<p class="text-[#8a7560] dark:text-white/60 text-[13px] font-normal leading-normal max-w-[360px]">Sazón AI</p>
+<p class="text-base font-normal leading-normal flex max-w-[360px] rounded-xl px-4 py-3 bg-[#f5f2f0] dark:bg-background-dark text-[#181411] dark:text-white">
+              ¡Perfecto! ¿Tienes alguna preferencia o restricción dietética que deba tener en cuenta?
+            </p>
+<!-- Quick Reply Chips -->
+<div class="flex gap-2 p-2 flex-wrap">
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40 px-4">
+<p class="text-primary dark:text-white/90 text-sm font-medium leading-normal">Vegetariano</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40 px-4">
+<p class="text-primary dark:text-white/90 text-sm font-medium leading-normal">Sin mariscos</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40 px-4">
+<p class="text-primary dark:text-white/90 text-sm font-medium leading-normal">Bajo en carbohidratos</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40 px-4">
+<p class="text-primary dark:text-white/90 text-sm font-medium leading-normal">No, ninguna</p>
+</button>
+</div>
+</div>
+</div>
+<!-- AI is Typing Indicator -->
+<div class="flex items-end gap-3 p-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full w-10 h-10 shrink-0" data-alt="Sazón AI assistant avatar with a tropical fruit pattern" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1ZtEXC8faFZBq37ot3Cup6bHiTyQyUYnbbUDIjcxP1qv3OLCtFSauPVbxlHtNlYNbImT9Mm28nYWYhTLCpHkwc_BhGCJUHYbMoGZ_kcpgSr4K6Sly865H1jZxpU9xmYp33C3tsNeSj0P_M2oyzaHLL_IxAf1CgdznV0WP6896Lg8_rKhv_PJXwy0udGiqMzjEyMyGQFkCC8Z7PlDTQ_yBQsu1vIDIsRIKgHGYh13IcsHUOBwHlL4MewWK8vC0I2RKI22X1BCwTNs");'></div>
+<div class="flex items-center gap-1.5 rounded-xl px-4 py-3 bg-[#f5f2f0] dark:bg-background-dark">
+<div class="size-2 bg-primary/40 rounded-full animate-bounce [animation-delay:-0.3s]"></div>
+<div class="size-2 bg-primary/40 rounded-full animate-bounce [animation-delay:-0.15s]"></div>
+<div class="size-2 bg-primary/40 rounded-full animate-bounce"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- Text Input Bar -->
+<footer class="sticky bottom-0 bg-background-light dark:bg-background-dark p-4 border-t border-gray-200 dark:border-white/10">
+<div class="flex items-center gap-2">
+<div class="flex-1 relative">
+<input class="w-full h-12 rounded-full bg-[#f5f2f0] dark:bg-background-dark pl-5 pr-12 text-[#181411] dark:text-white placeholder:text-[#8a7560] dark:placeholder:text-white/60 border-none focus:ring-2 focus:ring-primary focus:ring-inset" placeholder="Escribe tu mensaje..." type="text"/>
+</div>
+<button class="flex items-center justify-center size-12 rounded-full bg-primary text-white shrink-0 hover:bg-opacity-90 transition-colors">
+<span class="material-symbols-outlined text-2xl">send</span>
+</button>
+</div>
+</footer>
+</div>
+</body></html>
